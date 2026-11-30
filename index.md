@@ -45,7 +45,7 @@ Hat dich ein Heft hierher geschickt? Hier geht es zu seiner Seite.
   <img src="assets/titel/singender-baum.svg" alt="Der Baum singt auf einem verschneiten Hügel, um ihn Noten und Flocken." width="480" height="240">
   <span class="heft-text">
     <span class="heft-name">Der singende Baum</span>
-    <span class="heft-art">Malen und Singen · kommt noch</span>
+    <span class="heft-art">Malen und Singen</span>
     <span class="heft-satz">Ein Malheft mit 24 leeren Seiten. Jeden Tag singt der Baum ein anderes Weihnachtslied, und dazu entsteht ein Bild.</span>
   </span>
 </a>
