@@ -141,13 +141,13 @@ Seite A4, zum Verschicken oder Ausdrucken.
   <span class="flyer-name">Der schlafende Baum</span>
   <span class="flyer-art">PDF · eine Seite A4</span>
 </a>
-<a class="flyer-karte" href="flyer/wachender-baum.pdf?v=09f429d3" download="flyer-wachender-baum.pdf">
-  <img src="flyer/wachender-baum.webp?v=09f429d3" alt="" width="440" height="622" loading="lazy">
+<a class="flyer-karte" href="flyer/wachender-baum.pdf?v=ee86caae" download="flyer-wachender-baum.pdf">
+  <img src="flyer/wachender-baum.webp?v=ee86caae" alt="" width="440" height="622" loading="lazy">
   <span class="flyer-name">Der wachende Baum</span>
   <span class="flyer-art">PDF · eine Seite A4</span>
 </a>
-<a class="flyer-karte" href="flyer/strahlender-baum.pdf?v=11083f61" download="flyer-strahlender-baum.pdf">
-  <img src="flyer/strahlender-baum.webp?v=11083f61" alt="" width="440" height="622" loading="lazy">
+<a class="flyer-karte" href="flyer/strahlender-baum.pdf?v=f2c28f1b" download="flyer-strahlender-baum.pdf">
+  <img src="flyer/strahlender-baum.webp?v=f2c28f1b" alt="" width="440" height="622" loading="lazy">
   <span class="flyer-name">Der strahlende Baum</span>
   <span class="flyer-art">PDF · eine Seite A4</span>
 </a>
