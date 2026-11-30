@@ -31,16 +31,21 @@ Ordner. Administratorrechte braucht es dafür nicht, und die Werkstatt vom letzt
   und **Als Programm ausführbar** einschalten. Noch einmal rechts klicken und **Als Anwendung ausführen** wählen.
   Fehlen diese Einträge (älteres Ubuntu, anderer Dateimanager), geht es im Terminal: mit **Strg+Alt+T** öffnen,
   `bash ~/Downloads/installieren-wachender-baum-ubuntu.sh` eintippen und **Enter** drücken.
+- **Mac:**
+  [installieren-wachender-baum-macos.sh](https://github.com/tgd1975/pytree-adventskalender/releases/latest/download/installieren-wachender-baum-macos.sh)
+  herunterladen. Dann das **Terminal** öffnen (**cmd+Leertaste**, `Terminal` eintippen, **Enter**),
+  `bash ~/Downloads/installieren-wachender-baum-macos.sh` eintippen und **Enter** drücken. Fragt das Terminal, ob es auf den Ordner **Downloads**
+  zugreifen darf: **OK**.
 
-Danach startest du VS Code mit dem Symbol **Der wachende Baum** auf dem Desktop. Wie es weitergeht, zeigt dir die
-Erweiterung. Gibt es im Dezember eine neue Fassung, führst du die Installationsdatei einfach noch einmal aus. Deine
-Lösungen und dein Fortschritt bleiben.
+Danach startest du VS Code mit dem Symbol **Der wachende Baum** auf dem Desktop, auf dem Mac im Dock. Wie es weitergeht,
+zeigt dir die Erweiterung. Gibt es im Dezember eine neue Fassung, führst du die Installationsdatei einfach noch
+einmal aus. Deine Lösungen und dein Fortschritt bleiben.
 
 Von Hand geht es auch: Die Erweiterung `pytree-wachender-baum-….vsix` liegt unter
 [Releases](https://github.com/tgd1975/pytree-adventskalender/releases) beim neuesten Release „Der wachende Baum“ bei den **Assets**, dazu braucht
 es [VS Code](https://code.visualstudio.com/). Was die Installationsdateien genau tun, steht in ihren ersten Zeilen.
 
-Läuft unter Windows und Linux.
+Läuft unter Windows, macOS (ab macOS 13, mit Intel- oder M-Chip) und Linux.
 
 ## Den Baum auf das zweite Heft stellen
 

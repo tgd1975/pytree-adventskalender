@@ -57,6 +57,32 @@ der Werkstatt hat die Erweiterung selbst angelegt.
 Ein VS Code aus Flathub sieht das Python des Systems nur über Umwege. Nimm VS Code als `.deb` von
 [code.visualstudio.com](https://code.visualstudio.com/), als Snap oder über die Installationsdatei.
 
+### Geht das auch auf dem Mac?
+
+Ja, ab macOS 13 (Ventura), mit Intel- oder M-Chip. Lade `installieren-macos.sh` von der
+[Seite des Hefts](index.md#die-werkstatt-einrichten) herunter, öffne das **Terminal** (**cmd+Leertaste**, `Terminal`
+eintippen, **Enter**) und tippe `bash ~/Downloads/installieren-macos.sh`. Fragt das Terminal, ob es auf den Ordner
+**Downloads** zugreifen darf: **OK**. Danach liegt **Der schlafende Baum** im Dock. Deine Werkstatt liegt auf dem Mac in
+deinem Benutzerordner, nicht in „Dokumente“.
+
+### Auf dem Mac fragt ein Fenster, ob ich „Befehlszeilen-Entwicklerwerkzeuge“ installieren will
+
+Klick auf **Abbrechen**. Das Fenster kommt, wenn etwas Apples eigenes `python3` aufruft, das ohne diese Werkzeuge nur
+ein Platzhalter ist. Der Kalender braucht es nicht: Das Installationsskript bringt sein eigenes Python mit, und ohne
+Skript installiert **Python installieren** in der Erweiterung Python von python.org.
+
+### Im Heft steht Strg – welche Taste ist das auf dem Mac?
+
+Meist **cmd**: kopieren **cmd+C**, einfügen **cmd+V**, Zeilen auskommentieren **Umschalt+cmd+7**. Nur ein laufendes
+Programm im Terminal hältst du mit **ctrl+C** an (die Taste heißt auf dem Mac „control“). Und wo im Heft `python`
+steht, tippst du auf dem Mac `python3`.
+
+### Mein Mac hat macOS 13 oder 14 – bekomme ich noch Updates?
+
+Der Kalender läuft. VS Code hört auf diesen Systemen mit der Fassung 1.149 (Dezember 2026) auf, neuere gibt es von
+Microsoft dafür nicht. Das Installationsskript weiß das und bleibt bei der letzten Fassung, die läuft; die Erweiterung
+für den Kalender bekommt weiter Korrekturen.
+
 ### Ohne Baum mitmachen
 
 Dafür gibt es die Erweiterung in einer Fassung mit dem [Baum am Bildschirm](index.md#der-baum-am-bildschirm). Er steht
@@ -94,8 +120,9 @@ wie sie ist.
 
 ### Wo liegt meine Arbeit?
 
-Im Ordner **Adventskalender** unter **Dokumente**, je Türchen ein Ordner `tuer_01` bis `tuer_24` mit deiner
-`loesung_01.py` bis `loesung_24.py`. Die gehören dir: Kein Update überschreibt sie.
+Im Ordner **Adventskalender-1** unter **Dokumente** (auf dem Mac direkt in deinem Benutzerordner), je Türchen ein
+Ordner `tuer_01` bis `tuer_24` mit deiner `loesung_01.py` bis `loesung_24.py`. Die gehören dir: Kein Update
+überschreibt sie.
 
 ### Es gibt eine neue Fassung
 
@@ -106,19 +133,19 @@ Baum**. Was sich geändert hat, steht bei den
 
 ### Ich will an einem anderen Rechner weitermachen
 
-Nimm den ganzen Ordner **Adventskalender** mit und leg ihn dort unter **Dokumente** ab, solange VS Code geschlossen
-ist. Der Fortschritt steckt in einer Datei darin und kommt mit.
+Nimm den ganzen Ordner **Adventskalender-1** mit und leg ihn dort unter **Dokumente** ab (auf dem Mac in deinem
+Benutzerordner), solange VS Code geschlossen ist. Der Fortschritt steckt in einer Datei darin und kommt mit.
 
 ### Mein Programm hört nicht auf
 
 Hört eine Schleife nie auf, etwa weil sich in ihr nichts an der Bedingung ändert, läuft dein Programm nach
-**Ausprobieren** im Terminal immer weiter. Klick ins **Terminal** und drück **Strg+C**, das hält es an. Prüfen hält ein
+**Ausprobieren** im Terminal immer weiter. Klick ins **Terminal** und drück **Strg+C** (Mac: **ctrl+C**), das hält es an. Prüfen hält ein
 solches Programm selbst an und sagt dir, dass es an einer Schleife hängt.
 
 ### Der Knopf Prüfen tut nichts
 
-Öffne **Terminal → Neues Terminal**. Ist die Werkstatt offen, steht es schon im Ordner **Adventskalender**. Dort
-prüft zum Beispiel `python pruefer.py tuer_06` (unter Linux `python3`) Türchen 6 wie der Knopf und zeigt auch den Code
+Öffne **Terminal → Neues Terminal**. Ist die Werkstatt offen, steht es schon im Ordner **Adventskalender-1**.
+Dort prüft zum Beispiel `python pruefer.py tuer_06` (Mac und Linux: `python3`) Türchen 6 wie der Knopf und zeigt auch den Code
 des Tages.
 
 ### Prüfen lehnt meine Lösung ab, obwohl sie stimmt
