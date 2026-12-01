@@ -64,12 +64,14 @@ Maus ein, drückst **Bestätigen**, und er antwortet mit Licht und Ton.
 
 <img src="../assets/baum-am-bildschirm/schlafender-baum.png" alt="Ein Fenster von VS Code: links die Lösungsdatei eines Türchens, rechts der Baum am Bildschirm im Startbild dieses Hefts; darunter Stecker, acht Schalter und die Knöpfe Bestätigen und Note." width="720" height="369">
 
-[pytree-adventskalender-simulator.vsix](https://github.com/tgd1975/pytree-adventskalender/releases/latest/download/pytree-adventskalender-simulator.vsix) herunterladen, dann in VS Code: **Erweiterungen → … → Aus VSIX installieren** (englisch
-**Install from VSIX**). VS Code und Python müssen dafür schon da sein, selbst installiert oder mit einer
-Installationsdatei von oben. Hast du die Erweiterung schon, ersetzt diese Fassung sie; deine Lösungen und dein
-Fortschritt bleiben. Das Heft liegt als PDF darin, am Tor der Werkstatt öffnet es der Knopf **Das Heft lesen**. Eine
-Installationsdatei holt immer die Fassung ohne Baum: Führst du später eine noch einmal aus, installierst du danach
-diese Datei neu.
+- **Windows:** [installieren-simulator-windows.cmd](https://github.com/tgd1975/pytree-adventskalender/releases/latest/download/installieren-simulator-windows.cmd)
+- **Linux:** [installieren-simulator-ubuntu.sh](https://github.com/tgd1975/pytree-adventskalender/releases/latest/download/installieren-simulator-ubuntu.sh)
+- **Mac:** [installieren-simulator-macos.sh](https://github.com/tgd1975/pytree-adventskalender/releases/latest/download/installieren-simulator-macos.sh)
+
+Gestartet werden diese Installationsdateien wie die oben, nur mit diesen Dateinamen. Hast du die Werkstatt schon,
+tauschen sie nur die Erweiterung; deine Lösungen und dein Fortschritt bleiben. Das Heft bringt sie als PDF
+mit, am Tor der Werkstatt öffnet es der Knopf **Das Heft lesen**. Zurück zur Fassung ohne Baum geht es mit der Datei
+von oben.
 
 ## Ein Blick in Türchen 12 – Die Keksdose
 
