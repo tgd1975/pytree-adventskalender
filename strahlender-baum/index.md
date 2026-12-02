@@ -81,6 +81,14 @@ So sieht ein Türchen aus: ein Beispiel aus „Was du heute lernst“, darunter 
 <div class="zwei"><p>Schreib den Bauplan <code>Kerze</code> mit einem <code>__init__</code>, das <code>licht</code> bekommt. Jede neue Kerze merkt sich ihr Licht in <code>self.licht</code> und ist aus: <code>self.an = False</code>. Bau <code>Kerze(7)</code> und <code>Kerze(15)</code> und gib beide aus:</p><pre class="aus">Kerze 7, an: False&#10;Kerze 15, an: False</pre></div>
 </div>
 
+## Mit einem Kind
+
+Den Kalender gemeinsam mit einem Kind von 10 bis 14 machen: Das Elternheft sagt zu jedem Türchen auf einer halben Seite,
+worum es geht, was ihr ohne Rechner dazu knobeln könnt und was hinter den häufigsten Fehlermeldungen steckt. Python
+musst du dafür nicht können. Lösungen und Codes stehen nicht darin.
+
+[Elternheft herunterladen (PDF, 16 Seiten A4)](elternheft.pdf?v=5e514db9)
+
 ## Zum Weitergeben
 
 Der Flyer zeigt auf einer Seite A4, was der strahlende Baum ist – zum Verschicken oder Ausdrucken.

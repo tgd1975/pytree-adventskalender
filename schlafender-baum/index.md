@@ -82,6 +82,14 @@ So sieht ein Türchen aus: ein Beispiel aus „Was du heute lernst“, darunter 
 <div class="zwei"><p>Leg diese vier Sorten in genau dieser Reihenfolge in eine Liste <code>kekse</code>: <code>Vanillekipferl</code>, <code>Zimtsterne</code>, <code>Linzer Augen</code>, <code>Kokosbusserl</code>. Gib aus, wie viele Sorten es sind, welche die erste und welche die letzte ist:</p><pre class="aus">Sorten: 4&#10;Erste Sorte: Vanillekipferl&#10;Letzte Sorte: Kokosbusserl</pre></div>
 </div>
 
+## Mit einem Kind
+
+Den Kalender gemeinsam mit einem Kind von 10 bis 14 machen: Das Elternheft sagt zu jedem Türchen auf einer halben Seite,
+worum es geht, was ihr ohne Rechner dazu knobeln könnt und was hinter den häufigsten Fehlermeldungen steckt. Python
+musst du dafür nicht können. Lösungen und Codes stehen nicht darin.
+
+[Elternheft herunterladen (PDF, 16 Seiten A4)](elternheft.pdf?v=fd723740)
+
 ## Zum Weitergeben
 
 Der Flyer zeigt auf einer Seite A4, was der schlafende Baum ist – zum Verschicken oder Ausdrucken.

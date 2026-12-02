@@ -82,6 +82,14 @@ So sieht ein Türchen aus: ein Beispiel aus „Was du heute lernst“, darunter 
 <div class="zwei"><p>Leg das Gold des Sterns in ein Tupel <code>GOLD = (255, 180, 0)</code> und gib es aus. Nimm es dann mit <code>rot, gruen, blau = GOLD</code> auseinander und schreib die drei Anteile in eine Zeile:</p><pre class="aus">(255, 180, 0)&#10;Rot 255, Grün 180, Blau 0</pre></div>
 </div>
 
+## Mit einem Kind
+
+Den Kalender gemeinsam mit einem Kind von 10 bis 14 machen: Das Elternheft sagt zu jedem Türchen auf einer halben Seite,
+worum es geht, was ihr ohne Rechner dazu knobeln könnt und was hinter den häufigsten Fehlermeldungen steckt. Python
+musst du dafür nicht können. Lösungen und Codes stehen nicht darin.
+
+[Elternheft herunterladen (PDF, 16 Seiten A4)](elternheft.pdf?v=5246dbf3)
+
 ## Zum Weitergeben
 
 Der Flyer zeigt auf einer Seite A4, was der wachende Baum ist – zum Verschicken oder Ausdrucken.
